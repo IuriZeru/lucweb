@@ -1,23 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sushi Sakura — Calculator bacșiș</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="baner">
-<div class="tmbaner">
-<h2>🍣Sushi Sakura</h2>
-<p>calculeaza bacsirul</p>
+        <div class="tmbaner">
+            <h2>🍣 Sushi Sakura</h2>
+            <p class="subtitlu">Calculează bacșișul</p>
+        </div>
 
+        <div class="camp">
+            <label for="nota">Nota de plată, lei</label>
+            <input type="number" id="nota">
+            <span class="eroare" id="eroare-nota"></span>
+        </div>
 
+        <div class="camp">
+            <label for="bacsis">Bacșiș, %</label>
+            <input type="number" id="bacsis">
+            <span class="eroare" id="eroare-bacsis"></span>
+        </div>
 
-
-
-
+        <button id="btn-calculeaza">Calculează</button>
+        <div id="rezultat" class="rezultat">
+    <span class="linia-principala" id="rezultat-text"></span>
+    <span class="linia-secundara" id="rezultat-subtext"></span>
 </div>
+
+        <div class="rezultat" id="rezultat"></div>
     </div>
+
+    <script src="app.js"></script>
 </body>
 </html>
