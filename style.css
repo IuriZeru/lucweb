@@ -1,0 +1,31 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    margin: 0;
+}
+.baner {
+    position:relative;
+    left: 800px;
+    top:250px;
+    display: flex;
+    align-items: baseline;
+    background-color: #ffffff;
+    padding: 60px, 40px;
+    border-radius: 10px;
+    margin:20px 50px;
+    color:#000000;
+    height:350px;
+    width:280px;
+    overflow: visible;
+}
+.tmbaner {
+    display: flex;
+    flex-direction: column;
+    gap: 0; /* sau 0 dacă le vrei lipite complet, fără niciun spațiu */
+}
+.tmbaner h2,
+.tmbaner p {
+    position: relative;
+    left:6px;
+    margin: 0;
+}
